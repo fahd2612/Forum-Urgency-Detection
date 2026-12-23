@@ -1,0 +1,11 @@
+# Never commit student forum datasets or raw exports
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.pkl
+*.zip
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
